@@ -1,5 +1,5 @@
 // GTV - gor att spelet startar utan internet nar det ligger pa hemskarmen
-const V='gtv-3';
+const V='gtv-4';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(self.clients.claim())});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!/\/(GTV\.html|GTV-ikon\.png)$/.test(u.pathname))return;
